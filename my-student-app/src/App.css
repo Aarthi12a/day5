@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #45007e;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+ 
+}
+
+.input-form {
+  background-color: #c9b4ff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.input-form input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #fffafa;
+  border-radius: 4px;
+  background-color: #f9f2ff;
+    color:black;
+
+
+}
+
+.input-form button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #7f00e1;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.input-form button:hover {
+  background-color: #680076;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.student-card {
+  background-color: #f2e5fb;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.student-card h3 {
+  margin-top: 0;
+  color: #5e0780;
+  font-size: 20px;
+}
+
+.student-card p {
+  color: #313131;
+}
+
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  background-color: #f40018;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.delete-btn:hover {
+  background-color: #7600a1;
+}
